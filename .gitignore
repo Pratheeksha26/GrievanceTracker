@@ -41,6 +41,10 @@ Properties/PublishProfiles/
 *.sqlite
 *.db
 
+# Ad hoc SQL query files (may contain sensitive data)
+SQLQuery*.sql
+sqlquery*.sql
+
 # OS files
 Thumbs.db
 .DS_Store
