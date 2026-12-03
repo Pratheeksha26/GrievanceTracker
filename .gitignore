@@ -1,0 +1,46 @@
+
+# Visual Studio generated files
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Build output
+[Bb]in/
+[Oo]bj/
+
+# NuGet packages (restore using packages.config)
+packages/
+
+# IDE settings
+.idea/
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+*.publishsettings
+*.pfx
+*.p12
+*.key
+*.pem
+
+# Publish profiles (may contain credentials)
+Properties/PublishProfiles/
+
+# Logs and temporary files
+*.log
+[Tt]emp/
+[Tt]mp/
+
+# Database files and backups
+*.mdf
+*.ldf
+*.bak
+*.sqlite
+*.db
+
+# OS files
+Thumbs.db
+.DS_Store
