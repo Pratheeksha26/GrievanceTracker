@@ -34,16 +34,13 @@ Properties/PublishProfiles/
 [Tt]emp/
 [Tt]mp/
 
-# Database files and backups
+# Database files, backups, and ad hoc SQL scripts
 *.mdf
 *.ldf
 *.bak
 *.sqlite
 *.db
-
-# Ad hoc SQL query files (may contain sensitive data)
-SQLQuery*.sql
-sqlquery*.sql
+*.sql
 
 # OS files
 Thumbs.db
